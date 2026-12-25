@@ -10,6 +10,7 @@
     "typescript": "^5"
   },
   "dependencies": {
-    "dayjs": "^1.11.23"
+    "dayjs": "^1.11.23",
+    "ultrahtml": "^1.7.0"
   }
 }

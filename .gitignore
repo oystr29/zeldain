@@ -1,3 +1,6 @@
 node_modules/
 app.log
 .env
+curl.txt
+*.har
+*.mitm

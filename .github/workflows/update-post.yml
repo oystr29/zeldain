@@ -20,6 +20,8 @@ jobs:
         env:
           LINKEDIN_COOKIE: ${{ secrets.LINKEDIN_COOKIE }}
           LINKEDIN_CSRF_TOKEN: ${{ secrets.LINKEDIN_CSRF_TOKEN }}
+          LINKEDIN_POST_ACTIVITY_URN: ${{ secrets.LINKEDIN_POST_ACTIVITY_URN }}
+          LINKEDIN_SHAREBOX_SESSION_URN: ${{ secrets.LINKEDIN_SHAREBOX_SESSION_URN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: bun run index.ts
